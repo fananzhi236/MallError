@@ -1,0 +1,45 @@
+---
+sourceLocationPrefix: E:\mall
+baselineLinesOfCode: 65731
+unicodeNewlines: false
+columnKind: utf16
+primaryLanguage: java
+inProgress:
+  primaryLanguage: java
+  installedExtractors:
+    actions:
+     - E:/codeql/actions
+    cpp:
+     - E:/codeql/cpp
+    csharp:
+     - E:/codeql/csharp
+    csv:
+     - E:/codeql/csv
+    go:
+     - E:/codeql/go
+    html:
+     - E:/codeql/html
+    java:
+     - E:/codeql/java
+    javascript:
+     - E:/codeql/javascript
+    properties:
+     - E:/codeql/properties
+    python:
+     - E:/codeql/python
+    ruby:
+     - E:/codeql/ruby
+    rust:
+     - E:/codeql/rust
+    swift:
+     - E:/codeql/swift
+    xml:
+     - E:/codeql/xml
+    yaml:
+     - E:/codeql/yaml
+creationMetadata:
+  cliVersion: 2.23.1
+  creationTime: 2025-09-28T10:39:47.713313500Z
+overlayBaseDatabase: false
+overlayDatabase: false
+finalised: false

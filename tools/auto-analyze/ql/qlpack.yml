@@ -1,0 +1,6 @@
+name: auto-analyze-java
+version: 0.0.1
+libraryPathDependencies: codeql/java-all
+extractor: java
+
+

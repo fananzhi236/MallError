@@ -1,0 +1,63 @@
+[T 10:39:48 32736] Initializing tracer.
+[T 10:39:48 32736] Initializing tags.
+[T 10:39:48 32736] CodeQL CLI version 2.23.1
+[T 10:39:48 32736] Initializing tracer.
+[T 10:39:48 32736] Initializing tags.
+[T 10:39:48 32736] Allocated ID A040A56000007FE0_0000000000000001 (parent )
+[T 10:39:48 32736] ==== Candidate to intercept: E:\codeql\tools\win64\runner.exe (31752) ====
+[T 10:39:48 32736] Lua: === Intercepted call to e:\codeql\tools\win64\runner.exe ===
+[T 10:39:48 32736] Executing the following tracer actions:
+[T 10:39:48 32736] Tracer actions:
+[T 10:39:48 32736] pre_invocations(0)
+[T 10:39:48 32736] post_invocations(0)
+[T 10:39:48 32736] trace_languages(1): [java]
+[T 10:39:48 31752] Initializing tracer.
+[T 10:39:48 31752] Initializing tags.
+[T 10:39:48 31752] ID set to A040A56000007FE0_0000000000000001 (parent root)
+[T 10:39:48 31752] Allocated ID B0038D7500007C08_0000000000000001 (parent A040A56000007FE0_0000000000000001)
+[T 10:39:48 31752] ==== Candidate to intercept: C:\Windows\System32\cmd.exe (32664) ====
+[T 10:39:48 31752] Lua: === Intercepted call to c:\windows\system32\cmd.exe ===
+[T 10:39:48 31752] Executing the following tracer actions:
+[T 10:39:48 31752] Tracer actions:
+[T 10:39:48 31752] pre_invocations(0)
+[T 10:39:48 31752] post_invocations(0)
+[T 10:39:48 31752] trace_languages(1): [java]
+[T 10:39:48 32664] Initializing tracer.
+[T 10:39:48 32664] Initializing tags.
+[T 10:39:48 32664] ID set to B0038D7500007C08_0000000000000001 (parent A040A56000007FE0_0000000000000001)
+[T 10:39:48 32664] Allocated ID 411EA33B00007F98_0000000000000001 (parent B0038D7500007C08_0000000000000001)
+[T 10:39:48 32664] ==== Candidate to intercept: E:\codeql\tools\win64\java\bin\java.exe (11868) ====
+[T 10:39:48 32664] Lua: === Intercepted call to e:\codeql\tools\win64\java\bin\java.exe ===
+[T 10:39:48 32664] Executing the following tracer actions:
+[T 10:39:48 32664] Tracer actions:
+[T 10:39:48 32664] pre_invocations(0)
+[T 10:39:48 32664] post_invocations(0)
+[T 10:39:48 32664] trace_languages(1): [java]
+[T 10:39:48 11868] Initializing tracer.
+[T 10:39:48 11868] Initializing tags.
+[T 10:39:48 11868] ID set to 411EA33B00007F98_0000000000000001 (parent B0038D7500007C08_0000000000000001)
+[T 10:39:48 11868] Passing through -javaagent:E:\codeql\java\tools\codeql-java-agent.jar=ignore-project,java,kotlin to underlying JVM.
+[T 10:39:48 11868] Passing through -Xbootclasspath/a:E:\codeql\java\tools\codeql-java-agent.jar to underlying JVM.
+[T 10:39:48 11868] Intercepted JVM creation with extra hidden args: ['-javaagent:E:\codeql\java\tools\codeql-java-agent.jar=ignore-project,java,kotlin' '-Xbootclasspath/a:E:\codeql\java\tools\codeql-java-agent.jar' ] (result: 1, 0).
+[T 10:39:49 11868] Allocated ID 70B24BB900002E5C_0000000000000001 (parent 411EA33B00007F98_0000000000000001)
+[T 10:39:49 11868] ==== Candidate to intercept: E:\codeql\tools\win64\runner.exe (11812) ====
+[T 10:39:49 11868] Lua: === Intercepted call to e:\codeql\tools\win64\runner.exe ===
+[T 10:39:49 11868] Executing the following tracer actions:
+[T 10:39:49 11868] Tracer actions:
+[T 10:39:49 11868] pre_invocations(0)
+[T 10:39:49 11868] post_invocations(0)
+[T 10:39:49 11868] trace_languages(1): [java]
+[T 10:39:49 11812] Initializing tracer.
+[T 10:39:49 11812] Initializing tags.
+[T 10:39:49 11812] ID set to 70B24BB900002E5C_0000000000000001 (parent 411EA33B00007F98_0000000000000001)
+[T 10:39:49 11812] Allocated ID 9C1CC61E00002E24_0000000000000001 (parent 70B24BB900002E5C_0000000000000001)
+[T 10:39:49 11812] ==== Candidate to intercept: C:\Windows\System32\cmd.exe (17068) ====
+[T 10:39:49 11812] Lua: === Intercepted call to c:\windows\system32\cmd.exe ===
+[T 10:39:49 11812] Executing the following tracer actions:
+[T 10:39:49 11812] Tracer actions:
+[T 10:39:49 11812] pre_invocations(0)
+[T 10:39:49 11812] post_invocations(0)
+[T 10:39:49 11812] trace_languages(1): [java]
+[T 10:39:49 17068] Initializing tracer.
+[T 10:39:49 17068] Initializing tags.
+[T 10:39:49 17068] ID set to 9C1CC61E00002E24_0000000000000001 (parent 70B24BB900002E5C_0000000000000001)
