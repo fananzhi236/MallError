@@ -1,0 +1,26 @@
+项目总结
+一、目标：
+为 mall 项目构建全自动分析流程，提取 API 端点、追踪数据流、识别安全检查，输出结构化 JSON 报告供 LLM 漏洞分析。
+技术架构：
+代码分析引擎：CodeQL CLI
+查询语言：QL
+编排脚本：Python
+输出格式：JSON Schema
+二、已完成的核心组件：
+1. 数据结构设计
+定义 api_report.schema.json，覆盖端点信息、调用图、数据流、安全检查等
+2. CodeQL 查询集
+ApiEndpoints.ql：提取 Spring MVC 端点
+ApiCallGraph.ql：构建控制器到服务层的调用链
+SecurityChecks.ql：识别安全注解与参数校验
+DataflowToSQL.ql：追踪请求参数到 SQL 的数据流
+3. 自动化编排
+run_analysis.py：构建 CodeQL 数据库、运行查询、合并结果、生成报告
+run.ps1 / run.sh：一键执行入口
+三、目前的错误：
+在 Windows PowerShell 中执行 Unix 脚本 run.sh 报错
+错误：/usr/bin/env : 无法将"/usr/bin/env"项识别为 cmdlet
+四、当前状态：
+CodeQL 已安装并可用
+Maven错误
+Python 输出仍被抑制（Windows Store 版本问题）
